@@ -3,7 +3,7 @@
 
 # Events I've Organized!
 
-<img width="3840" height="941" alt="sunbeam-banner (1)" src="https://github.com/user-attachments/assets/36572a76-4ec9-4d6c-95e5-b0193f90e1c9" />
+<img width="3840" height="941" alt="Snowglobe-banner" src="https://github.com/user-attachments/assets/ce177335-d5ee-46ef-a704-e09618c50d3c" />
 
 <img width="3840" height="941" alt="sunbeam-banner" src="https://github.com/user-attachments/assets/96aff585-1461-4596-ba09-5bf0b26f3ee7" />
 
