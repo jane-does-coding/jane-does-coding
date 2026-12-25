@@ -4,11 +4,12 @@
 
 <h2 style="margin: 0; padding: 0;">Events I've Organized!</h2>
 
-<img width="3840" height="800" alt="Snowglobe-banner" src="https://github.com/user-attachments/assets/8daa87ba-fb45-4eaf-826a-181c9463048e" />
+<img width="3840" height="740" alt="Snowglobe-banner (3)" src="https://github.com/user-attachments/assets/31804fcb-c8ac-43d4-99a6-c0937957ff00" />
 
-<img width="3840" height="800" alt="sunbeam-banner" src="https://github.com/user-attachments/assets/d31f2288-6ec4-4db8-b212-9aa238859d37" />
+<img width="3840" height="740" alt="sunbeam-banner (7)" src="https://github.com/user-attachments/assets/23543585-bb4e-4997-a446-602c29d7759d" />
 
-<img width="3840" height="800" alt="campfire-utah-banenr" src="https://github.com/user-attachments/assets/4268636d-2278-4ac8-9fce-16e250addd49" />
+<img width="3840" height="740" alt="campfire-utah-banenr (7)" src="https://github.com/user-attachments/assets/e8fc3b8f-1e42-4d04-8e62-c0058da6bf56" />
+
 
 <h2 style="margin: 0; padding: 0;">Some projects I'm proud of:</h2>
 
