@@ -1,4 +1,6 @@
-<img width="1710" height="239" alt="header" src="https://github.com/user-attachments/assets/3bd7114e-ff4a-477d-a461-9b51c60f133c" />
+<img width="1710" height="156" alt="header (1)" src="https://github.com/user-attachments/assets/e6dfa7ee-91a2-4bc4-874b-f0fd3c4cc45a" />
+
+<p align="center">Creative Developer • UI/UX Designer • Engineer • Events Organizer</p>
 
 <p size="40px"><b>Events I've Organized!</b></p>
 
