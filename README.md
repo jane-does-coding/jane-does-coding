@@ -2,7 +2,7 @@
 
 <p align="center">Creative Developer • UI/UX Designer • Engineer • Events Organizer</p>
 
-<p size="40px"><b>Events I've Organized!</b></p>
+<h2 style="margin: 0; padding: 0;">Events I've Organized!</h2>
 
 <img width="3840" height="800" alt="Snowglobe-banner" src="https://github.com/user-attachments/assets/8daa87ba-fb45-4eaf-826a-181c9463048e" />
 
@@ -10,7 +10,7 @@
 
 <img width="3840" height="800" alt="campfire-utah-banenr" src="https://github.com/user-attachments/assets/4268636d-2278-4ac8-9fce-16e250addd49" />
 
-# Some projects I'm proud of:
+<h2 style="margin: 0; padding: 0;">Some projects I'm proud of:</h2>
 
 | Image | Description |
 | --- | --- |
