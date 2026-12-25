@@ -1,5 +1,4 @@
 <img width="1710" height="239" alt="header" src="https://github.com/user-attachments/assets/3bd7114e-ff4a-477d-a461-9b51c60f133c" />
-
 # Events I've Organized!
 
 <img width="3840" height="800" alt="Snowglobe-banner" src="https://github.com/user-attachments/assets/8daa87ba-fb45-4eaf-826a-181c9463048e" />
