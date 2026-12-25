@@ -1,13 +1,12 @@
-
-<img width="1710" height="161" alt="Frame 20" src="https://github.com/user-attachments/assets/84272a26-c8b8-4053-898a-205a44a0e670" />
+<img width="1710" height="239" alt="header" src="https://github.com/user-attachments/assets/3bd7114e-ff4a-477d-a461-9b51c60f133c" />
 
 # Events I've Organized!
 
-<img width="3840" height="941" alt="Snowglobe-banner" src="https://github.com/user-attachments/assets/ce177335-d5ee-46ef-a704-e09618c50d3c" />
+<img width="3840" height="800" alt="Snowglobe-banner" src="https://github.com/user-attachments/assets/8daa87ba-fb45-4eaf-826a-181c9463048e" />
 
-<img width="3840" height="941" alt="sunbeam-banner" src="https://github.com/user-attachments/assets/96aff585-1461-4596-ba09-5bf0b26f3ee7" />
+<img width="3840" height="800" alt="sunbeam-banner" src="https://github.com/user-attachments/assets/d31f2288-6ec4-4db8-b212-9aa238859d37" />
 
-<img width="3840" height="941" alt="campfire-utah-banenr (1)" src="https://github.com/user-attachments/assets/a8eca227-ed75-445f-bf84-9be5d75661c4" />
+<img width="3840" height="800" alt="campfire-utah-banenr" src="https://github.com/user-attachments/assets/4268636d-2278-4ac8-9fce-16e250addd49" />
 
 # Some projects I'm proud of:
 
