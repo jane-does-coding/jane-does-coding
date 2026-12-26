@@ -10,7 +10,6 @@
 
 <img width="3840" height="740" alt="campfire-utah-banenr (7)" src="https://github.com/user-attachments/assets/e8fc3b8f-1e42-4d04-8e62-c0058da6bf56" />
 
-
 <h2 style="margin: 0; padding: 0;">Some projects I'm proud of:</h2>
 
 | Image | Description |
@@ -18,19 +17,12 @@
 | <img width="100%" height="600" alt="marionette" src="https://github.com/user-attachments/assets/569a5115-3302-4522-b05f-8bc7ffb90c71" /> | A website where a Marionette Doll is exploring the ethics of AI use in creative fields and artwork. Made with custom art and custom animations in Procreate. |
 | <img width="100%" height="600" alt="what-the-duck" src="https://github.com/user-attachments/assets/46a2da1b-8771-4c2e-bfde-69728574c7f8" /> | What the Duck, a website which won Waystar Hackathon Hack the SDLC 2026 Sponsored by Nasdaq, where I made AI tools which can help improve Sprint Planning in SDLC. |
 
-
-<br>
-
-## Languages & Technologies:
+<h2 style="margin: 0; padding: 0;">Languages & Tools:</h2>
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,py,materialui,tailwind,bootstrap,sass,mongodb,nodejs,express,react,nextjs,prisma,supabase,svelte,godot)](https://skillicons.dev)
 
-## Tools:
-
 [![My Skills](https://skillicons.dev/icons?i=git,github,postman,vite,vscode,idea,atom,bash,figma)](https://skillicons.dev)
 
-<br>
-
-### :fire: My Stats:
+<h2 style="margin: 0; padding: 0;">My Stats:</h2>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=jane-does-coding&theme=dark&hide_border=true)](https://git.io/streak-stats)
